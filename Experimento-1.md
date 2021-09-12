@@ -7,4 +7,4 @@ https://github.com/abaron10/MISW4202_G7_WZ8
 - Un archivo en Excel “Datos de Prueba Experimento” que contiene los datos de los resultados y las gráficas que fueron incluidas en este informe junto con sus datos base. Este documento se encuentra adjunto en este link :  
 https://github.com/abaron10/MISW4202_G7_WZ8/files/7149799/Datos.de.Pruebas.Experimento.-.Editable.xlsx
 - Un video de la presentación del experimento realizado con los miembros del equipo realizando las respectivas explicaciones, para ver este video seguir el link:  
-https://uniandes-edu-co.zoom.us/rec/share/XYGrDpo7a-tlqHpQE0llVEi_1u7zs2xGciUrQeeiMCBj9nraH1L7VRWDihsq--h0.xT5gsMicLdfEF1JL?startTime=1631457212000 
+https://uniandes-my.sharepoint.com/:v:/g/personal/lm_silvaa1_uniandes_edu_co/EbJofT6CjWhKuSsPgtlVFCUBCLX8gTgjncY10Zi5ZWKLYw?e=N8hK64
