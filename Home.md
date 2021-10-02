@@ -11,3 +11,7 @@
 
 ## Resultados experimentos 
 [Experimento 1](https://github.com/abaron10/MISW4202_G7_WZ8/wiki/Experimento-1)
+
+
+## Resultados experimentos 
+[Experimento 2](https://github.com/abaron10/MISW4202_G7_WZ8/wiki/Experimento-2)
