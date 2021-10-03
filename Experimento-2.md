@@ -3,7 +3,9 @@ Las evidencias de este experimento se encuentran disponibles para consulta y rev
 
 - El código fuente de este experimento se encuentra en la sección de código de este repositorio. 
 https://github.com/abaron10/MISW4202_G7_WZ8/tree/feature/monitor-voting/experiment2
-- El informe de resultados que se encuentra adjunto en este link :   https://github.com/abaron10/MISW4202_G7_WZ8/blob/main/Informe%20de%20Resultados%20del%20Experimento%20-%20Grupo%207.pdf
+- El informe de resultados que se encuentra adjunto en este link :   
+link (Aclaración importante , debe ingresar con la cuenta Uniandes para poder verlo):  
+https://uniandes-my.sharepoint.com/:w:/g/personal/lm_silvaa1_uniandes_edu_co/EcHSLLazjvxPoJ5KIvV8q_kBxdP8aVagy46PGSH4zBV3Yw?e=AKrNFC
 - Diapositivas con la información de resultados del experimento 2.
 link (Aclaración importante , debe ingresar con la cuenta Uniandes para poder verlo):  
 https://uniandes-my.sharepoint.com/:p:/g/personal/lm_silvaa1_uniandes_edu_co/EYYZE9fWiFFCoSW36nBG2XYBfv-KiTgxC13SgkXBtgvprw?e=ZCZkR2
